@@ -1,0 +1,10 @@
+.next/
+node_modules/
+dist/
+build/
+.env*.local
+.DS_Store
+*.log
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/

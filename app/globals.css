@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #f7f4ee;
+  color: #111827;
+  font-family: "Avenir Next", Aptos, "Segoe UI", sans-serif;
+}
+
+body::before {
+  display: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  color: #ffffff;
+  background: #111827;
+}
+
+.display-serif {
+  font-family: "Avenir Next", Aptos, "Segoe UI", sans-serif;
+}
+
+.focus-ring {
+  outline: 3px solid rgba(228, 87, 46, 0.28);
+  outline-offset: 3px;
+}
